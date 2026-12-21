@@ -1,0 +1,10 @@
+name: ara3316
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fractions Pattern Finder — spots the pattern in fractions from three values and predicts a later term (ARA 3316, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3316:
+    main: src/main.cr
